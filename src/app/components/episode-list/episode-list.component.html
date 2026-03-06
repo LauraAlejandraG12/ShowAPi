@@ -1,0 +1,28 @@
+<section class="episodesContainer">
+
+  <section class="episodesList">
+
+      <img class="imgEpisode" [src]="episode.image.medium" alt="Imagen episodio">
+
+      <div class="episodeInfo">
+        <p class="episodeTitle">{{episode.name}}</p>
+
+        <div class="episodeData">
+          <span>Temporada: {{episode.season}}</span>
+          <span>Episodio: {{episode.number}}</span>
+          <span> Duración: {{episode.runtime}} min</span>
+        </div>
+
+        <div class="episodeData">
+          <span>Fecha: {{episode.airdate}}</span>
+          <span>Hora: {{episode.airtime}}</span>
+        </div>
+
+        <a [href]="episode.url">Ver episodio</a>
+
+        <p class="episodeSummary" [innerHTML]="episode.summary"></p>
+      </div>
+
+  </section>
+
+</section>

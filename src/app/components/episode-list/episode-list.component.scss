@@ -1,0 +1,77 @@
+
+h2{
+  text-align:center;
+  margin:30px 0;
+  color:#4d7891;
+  font-size:2rem;
+}
+
+
+.episodesContainer{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+  padding:20px 60px;
+}
+
+.episodesList{
+  display:flex;
+  gap:25px;
+  background:#bacbd6;
+  border-radius:16px;
+  padding:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+  transition:0.3s;
+  align-items:center;
+}
+
+.episodesList:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+.imgEpisode{
+  width:220px;
+  height:170px;
+  object-fit:cover;
+  border-radius:12px;
+  flex-shrink:0;
+}
+
+
+.episodesList p{
+  margin:4px 0;
+  font-size:0.9rem;
+  color:#1f2f38;
+}
+
+.episodeTitle{
+  font-size: 20px;
+}
+
+.episodeData {
+   display: flex;
+   flex-direction: column;
+}
+
+.episodeData span{
+  padding-bottom: 3px;
+}
+
+.episodesList a{
+  display:inline-block;
+  margin:8px 0;
+  text-decoration:none;
+  color:#4d7891;
+  font-weight:bold;
+  border:2px solid #4d7891;
+  padding:6px 12px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.episodesList a:hover{
+  background:#4d7891;
+  color:white;
+}
+

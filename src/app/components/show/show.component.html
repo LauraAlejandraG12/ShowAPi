@@ -1,0 +1,19 @@
+<section class="verShow" *ngIf = "show">
+
+    <div class="infor">
+    <h3>{{show.name}}</h3>
+    <img class="imgShow" [src]="show.image.medium" alt="">
+    </div>
+
+    <div class="infor1">
+    <h3>Información del show</h3>
+    <p>Lenguaje: {{show.language}}</p>
+    <p>Genero: {{show.genres}}</p>
+    <p>Duración: {{show.runtime}} minutos</p>
+    <a [href]="show.url">Ver show</a>
+     <a class="btnEpisodes" href="https://www.tvmaze.com/shows/35352/art-of-spain/episodes" target="_blank">Ver episodios</a>
+    </div>
+</section>
+
+
+  
